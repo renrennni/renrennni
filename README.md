@@ -1,5 +1,7 @@
 # Renita Dwi Setiyani
 
+<div align="center">
+
 ### welcome to my little corner of the internet ♡
 
 **Web Developer · UI/UX Designer · Creative Explorer**
@@ -107,23 +109,25 @@ A minimalist 3D puzzle game where players plan their movements to grow moss acro
 
 ### 💻 Programming Languages
 
-![Programming Languages](https://skillicons.dev/icons?i=html,css,js,ts,php&theme=light)
+![Programming Languages](https://skillicons.dev/icons?i=html,css,js,ts,php,python&theme=light)
 
 ### 🧩 Frameworks & Libraries
 
 ![Frameworks](https://skillicons.dev/icons?i=laravel,react,bootstrap,tailwind&theme=light)
 
-### 🗄️ Database
+### 🗄️ Database & Local Development
 
 ![Database](https://skillicons.dev/icons?i=mysql&theme=light)
 
+![Laragon](https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=laragon&logoColor=white)
+
 ### 🎨 Design & Game Development
 
-![Design and Game Development](https://skillicons.dev/icons?i=figma,unity&theme=light)
+![Design and Game Development](https://skillicons.dev/icons?i=figma,canva,unity&theme=light)
 
 ### 🛠️ Development Tools
 
-![Development Tools](https://skillicons.dev/icons?i=git,github,vscode&theme=light)
+![Development Tools](https://skillicons.dev/icons?i=git,github,vscode,docker,powershell&theme=light)
 
 ---
 
@@ -145,11 +149,11 @@ Have an interesting idea, want to collaborate, or simply want to say hello?
 
 I'd love to hear from you. My door is always open! ♡
 
-- 📧 [Email](mailto:renitadwi2627@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/renitadwise)
-- 📸 [Instagram](https://www.instagram.com/renita.hyo/)
-- 🌐 [Portfolio](https://canva.link/portfolio-renita-2026)
-- 🐙 [GitHub](https://github.com/renrennni)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:renitadwi2627@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renitadwise)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/renita.hyo/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-9B72CF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://canva.link/portfolio-renita-2026)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/renrennni)
 
 ---
 
@@ -159,4 +163,4 @@ I'd love to hear from you. My door is always open! ♡
 
 **Made with ♡ by Renita Dwi Setiyani**
 
-<sub> see you in my next project! ✨</sub>
+*See you in my next project! ✨*
