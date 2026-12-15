@@ -19,7 +19,7 @@ I enjoy turning ideas into digital experiences through code, design, and a littl
 
 A little collection of ideas I've turned into digital experiences.
 
-#### 💙 01. PepePort
+### 💙 01. PepePort
 **Smart Digital Village Portal**
 
 A digital village platform integrating village information, administrative service guidance, news, community activities, an MSME catalogue, an admin dashboard, and an information chatbot.
@@ -30,7 +30,7 @@ A digital village platform integrating village information, administrative servi
 
 ---
 
-#### 🤖 02. PepeBot
+### 🤖 02. PepeBot
 **Village Information Chatbot**
 
 A conversational chatbot that helps residents discover village information using Retrieval-Augmented Generation (RAG).
@@ -41,7 +41,7 @@ A conversational chatbot that helps residents discover village information using
 
 ---
 
-#### 💼 03. JobSync
+### 💼 03. JobSync
 **Smart Job Search**
 
 A modern job search landing page introducing skill-based job discovery, transferable skill insights, resume uploads, and job match scores.
@@ -52,7 +52,7 @@ A modern job search landing page introducing skill-based job discovery, transfer
 
 ---
 
-#### 🌸 04. Portfolio Renita
+### 🌸 04. Portfolio Renita
 **Personal Portfolio Website**
 
 My personal website showcasing my projects, technical skills, educational background, and interests in technology.
@@ -61,7 +61,7 @@ My personal website showcasing my projects, technical skills, educational backgr
 
 ---
 
-#### 🌊 05. Nelayar
+### 🌊 05. Nelayar
 **AI-Powered Fishing Information Platform**
 
 A web platform combining AI and satellite data to help fishermen identify potential fishing areas, monitor ocean conditions, and plan safer routes.
@@ -72,7 +72,7 @@ A web platform combining AI and satellite data to help fishermen identify potent
 
 ---
 
-#### 🍳 06. We're Cooked
+### 🍳 06. We're Cooked
 **Cooking RPG Game**
 
 A cooking-themed RPG where players hunt ingredients, battle food-themed monsters, and prepare meals under time pressure.
@@ -83,7 +83,7 @@ A cooking-themed RPG where players hunt ingredients, battle food-themed monsters
 
 ---
 
-#### 🌿 07. Moss Path
+### 🌿 07. Moss Path
 **Minimalist 3D Puzzle Game**
 
 A minimalist 3D puzzle game where players plan their movements to grow moss across tile-based levels before time runs out.
@@ -94,7 +94,7 @@ A minimalist 3D puzzle game where players plan their movements to grow moss acro
 
 ---
 
-## ⚙️ My Little Toolbox
+### ⚙️ My Little Toolbox
 
 | 💻 Programming Languages | 🧩 Frameworks & Libraries |
 |:---:|:---:|
@@ -106,7 +106,7 @@ A minimalist 3D puzzle game where players plan their movements to grow moss acro
 
 ---
 
-## 📚 Currently Learning
+### 📚 Currently Learning
 
 A little progress every day! Here's what I'm currently exploring:
 
@@ -119,7 +119,7 @@ A little progress every day! Here's what I'm currently exploring:
 
 ---
 
-## 💌 Let's Connect!
+### 💌 Let's Connect!
 
 Have an interesting idea, want to collaborate, or simply want to say hello?
 
