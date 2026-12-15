@@ -124,7 +124,9 @@ A minimalist 3D puzzle game where players plan their movements to grow moss acro
 
 ### 🎨 Design & Game Development
 
-![Design and Game Development](https://skillicons.dev/icons?i=figma,canva,unity&theme=light)
+![Figma and Unity](https://skillicons.dev/icons?i=figma,unity&theme=light)
+
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
 ### 🛠️ Development Tools
 
