@@ -1,197 +1,227 @@
+# 🤖 RENITA.EXE
 
-![Renita Dwi Setiyani](https://capsule-render.vercel.app/api?type=rect&color=0F1D3D&height=180&section=header&text=RENITA%20DWI%20SETIYANI&fontSize=32&fontColor=FFFFFF&fontAlignY=43&desc=DESIGN-MINDED%20DEVELOPER%20%7C%20BUILDING%20WITH%20PURPOSE&descSize=11&descAlignY=65&descColor=AFC7F5)
-
-# Renita Dwi Setiyani
-
-**WEB DEVELOPER · UI/UX DESIGNER · INFORMATICS MANAGEMENT STUDENT**
-
-Surabaya, Indonesia · Universitas Negeri Surabaya
-
-[Portfolio](https://renrennni.github.io/Portfolio-Renita/) · [GitHub](https://github.com/renrennni) · [LinkedIn](https://www.linkedin.com/in/renita-dwi)
-
-
+\<p align="center">   \<b>૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა SYSTEM ONLINE!\</b>   \<br/>   \<i>Initializing creativity... loading ideas... building something meaningful!\</i> \</p>
 
 ---
 
-## Hello, I'm Renita.
+### 💗 SYSTEM PROFILE
 
-I'm an Informatics Management student at **Universitas Negeri Surabaya** with an interest in web development, UI/UX design, and emerging technologies.
+```text
+╭──────────────────────────────────────╮
+│         DEVELOPER INFORMATION        │
+├──────────────────────────────────────┤
+│ NAME       : Renita Dwi Setiyani     │
+│ USERNAME   : @renrennni              │
+│ ROLE       : Web Developer           │
+│             UI/UX Designer           │
+│ EDUCATION  : Informatics Management  │
+│ LOCATION   : Surabaya, Indonesia     │
+│ STATUS     : Always Learning ♡       │
+╰──────────────────────────────────────╯
+```
 
-I enjoy exploring the intersection of technology, design, and problem-solving to create digital experiences that are functional, intuitive, and meaningful.
+Hello, human! 👋
 
-My goal is simple: **turn thoughtful ideas into useful digital products.**
+I'm **Renita**, an Informatics Management student at **Universitas Negeri Surabaya**.
 
-## My Approach
+I'm interested in building digital experiences through code, design, and technology. I enjoy turning random ideas into useful applications, designing friendly interfaces, and experimenting with creative projects.
 
-I believe a good digital product is more than just a working application. It should understand its users, communicate information clearly, and make everyday tasks easier.
+My little robot brain is currently interested in:
 
-- **Experience** — Exploring intuitive interfaces and user-centered design.
-- **Development** — Building responsive and functional digital applications.
-- **Problem Solving** — Transforming real-world needs into practical digital solutions.
-- **Continuous Learning** — Exploring new technologies and improving through hands-on projects.
+- 💻 Web Development
+- 🎨 UI/UX Design
+- 🤖 Artificial Intelligence
+- 🎮 Game Development
+- 🗄️ Database Systems
 
-## Selected Works
+**Current mission:** Build useful things, learn new technologies, and make the digital world a little friendlier!
 
-A collection of projects that reflect my interests in web development, digital experiences, artificial intelligence, and game development.
+---
 
-### 01 / PepePort
+### ⚙️ CURRENT SYSTEM STATUS
+
+```text
+[✓] Creativity module       LOADED
+[✓] Design module           LOADED
+[✓] Coding module           RUNNING
+[✓] Curiosity engine        ACTIVE
+[~] Learning new things     IN PROGRESS
+[∞] Collecting ideas        ALWAYS ON
+```
+
+---
+
+### 🧪 PROJECT LABORATORY
+
+Welcome to my little project laboratory!
+Here are some digital experiments I've worked on.
+
+#### 💙 01. PepePort
 
 **Smart Digital Village Portal**
 
-A digital platform designed to bring village information and services into one accessible space. PepePort integrates village profiles, administrative service information, news, community activities, an MSME catalogue, an administration dashboard, and an information chatbot.
+A digital village platform that integrates village information, administrative service guidance, news, community activities, an MSME catalogue, an admin dashboard, and an information chatbot.
 
-**Focus:** Full-stack Development · Digital Public Services · User Experience
+`Laravel 13` `React 19` `TypeScript` `Inertia.js` `MySQL` `Tailwind CSS`
 
-**Built with:** Laravel 13 · React 19 · TypeScript · Inertia.js · MySQL · Tailwind CSS
+**Mission:** Making village information easier to access.
 
-[Explore Repository →](https://github.com/reni-i/PepePort)
+[↗ ACCESS REPOSITORY](https://github.com/renrennni/PepePort)
 
 ---
 
-### 02 / PepeBot
+#### 🤖 02. PepeBot
 
 **Village Information Chatbot**
 
-A conversational chatbot designed to help residents find relevant village information. It explores Retrieval-Augmented Generation (RAG) to retrieve knowledge from village information sources and provide contextual responses.
+A conversational chatbot that helps residents discover village information through Retrieval-Augmented Generation (RAG).
 
-**Focus:** Artificial Intelligence · RAG · Information Retrieval · Conversational Interface
+`AI` `RAG` `Information Retrieval`
 
-[Visit Website →](https://pepebot.my.id/)
+**Mission:** Helping people find information through conversation.
+
+[↗ LAUNCH PEPEBOT](https://pepebot.my.id/)
 
 ---
 
-### 03 / JobSync
+#### 💼 03. JobSync
 
 **Smart Job Search**
 
-A modern job search landing page that introduces a skill-based approach to discovering career opportunities. It focuses on transferable skills, job match scores, resume uploads, and helping users explore roles beyond their previous job titles.
+A modern job search landing page introducing skill-based job discovery, transferable skill insights, resume uploads, and job match scores.
 
-**Focus:** Frontend Development · UI Design · Responsive Design
+`HTML5` `CSS3` `Bootstrap 5` `Font Awesome`
 
-**Built with:** HTML5 · CSS3 · Bootstrap 5 · Font Awesome
+**Mission:** Making job discovery more skill-focused.
 
-[Live Demo →](https://reni-i.github.io/JobSync/) · [Repository →](https://github.com/reni-i/JobSync)
+[↗ LIVE DEMO](https://renrennni.github.io/JobSync/) · [SOURCE CODE](https://github.com/renrennni/JobSync)
 
 ---
 
-### 04 / Portfolio Renita
+#### 🌷 04. Portfolio Renita
 
 **Personal Portfolio Website**
 
-A personal website showcasing my projects, technical skills, educational background, and interests in technology and digital product development.
+A personal website showcasing my projects, skills, educational background, and interests in technology and digital product development.
 
-**Focus:** Web Development · Personal Branding · Responsive Design
+**Mission:** A little digital home to introduce myself.
 
-[Live Website →](https://reni-i.github.io/Portfolio-Renita/) · [Repository →](https://github.com/reni-i/Portfolio-Renita)
+[↗ VISIT PORTFOLIO](https://renrennni.github.io/Portfolio-Renita/) · [SOURCE CODE](https://github.com/renrennni/Portfolio-Renita)
 
 ---
 
-### 05 / Nelayar
+#### 🌊 05. Nelayar
 
 **AI-Powered Fishing Information Platform**
 
-A web platform that combines AI and satellite data to help fishermen identify potential fishing areas, monitor ocean conditions, and plan safer routes.
+A web platform combining AI and satellite data to help fishermen identify potential fishing areas, monitor ocean conditions, and plan safer routes.
 
-**Focus:** UI/UX Design · Digital Innovation · AI
+`Laravel` `AI` `UI/UX Design`
 
-[Visit Website →](https://nelayar.com/)
+**Mission:** Turning ocean data into useful information.
+
+[↗ VISIT NELAYAR](https://nelayar.com/)
 
 ---
 
-### 06 / We're Cooked
+#### 🍳 06. We're Cooked
 
 **Cooking RPG Game**
 
 A cooking-themed RPG where players hunt ingredients, battle food-themed monsters, and prepare meals under time pressure.
 
-**Focus:** Game Development · Gameplay Design
+`Unity` `Game Development`
 
-**Built with:** Unity
+**Mission:** Survive the kitchen, collect ingredients, and cook!
 
-[Play on itch.io →](https://tim-pateks.itch.io/were-cooked)
+[↗ PLAY ON ITCH.IO](https://tim-pateks.itch.io/were-cooked)
 
 ---
 
-### 07 / Moss Path
+#### 🌿 07. Moss Path
 
 **Minimalist 3D Puzzle Game**
 
 A minimalist 3D puzzle game where players plan their movements to grow moss across tile-based levels before time runs out.
 
-**Focus:** Game Development · UI/UX Design · Puzzle Mechanics
+`Unity` `3D Game` `UI/UX Design`
 
-**Built with:** Unity
+**Mission:** Grow the moss. Solve the puzzle. Beat the clock.
 
-[Play on itch.io →](https://renrennn.itch.io/moss-path)
-
----
-
-## Tools & Technologies
-
-The tools I use depend on the problems I'm working on.
-
-**Programming Languages**
-
-\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,php&theme=light](https://skillicons.dev/icons?i=html,css,js,ts,php\&theme=light)" height="38" />
-
-**Frameworks & Libraries**
-
-\<img src="[https://skillicons.dev/icons?i=laravel,react,bootstrap,tailwind&theme=light](https://skillicons.dev/icons?i=laravel,react,bootstrap,tailwind\&theme=light)" height="38" />
-
-**Database**
-
-\<img src="[https://skillicons.dev/icons?i=mysql&theme=light](https://skillicons.dev/icons?i=mysql\&theme=light)" height="38" />
-
-**Design & Game Development**
-
-\<img src="[https://skillicons.dev/icons?i=figma,unity&theme=light](https://skillicons.dev/icons?i=figma,unity\&theme=light)" height="38" />
-
-**Tools & Workflow**
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=light](https://skillicons.dev/icons?i=git,github,vscode\&theme=light)" height="38" />
+[↗ PLAY ON ITCH.IO](https://renrennn.itch.io/moss-path)
 
 ---
 
-## Beyond the Code
+### 🔩 ROBOT TOOLKIT
 
-My curiosity goes beyond writing code.
+My current collection of tools and technologies.
 
-I'm also interested in:
+**PROGRAMMING LANGUAGES**
 
-- UI/UX exploration and interface patterns.
-- Digital product development.
-- Game mechanics and interactive experiences.
-- Artificial intelligence and emerging technologies.
-- Creative approaches to solving everyday problems.
+- HTML · CSS · JavaScript · TypeScript · PHP
 
-I enjoy learning through experimentation, building projects, and discovering better ways to create digital experiences.
+**FRAMEWORKS & LIBRARIES**
 
-## GitHub Activity
+- Laravel · React · Inertia.js · Bootstrap · Tailwind CSS
 
-\<div align="center">
+**DATABASE**
 
-\<img height="160" src="[https://github-readme-stats.vercel.app/api?username=reni-i&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0F1D3D&icon_color=2750B4&text_color=526078&rank_icon=github](https://github-readme-stats.vercel.app/api?username=reni-i\&show_icons=true\&hide_border=true\&bg_color=FFFFFF\&title_color=0F1D3D\&icon_color=2750B4\&text_color=526078\&rank_icon=github)" />
+- MySQL
 
-\<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=reni-i&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0F1D3D&text_color=526078](https://github-readme-stats.vercel.app/api/top-langs/?username=reni-i\&layout=compact\&hide_border=true\&bg_color=FFFFFF\&title_color=0F1D3D\&text_color=526078)" />
+**DESIGN & GAME DEVELOPMENT**
 
-\</div>
+- Figma · Unity
+
+**DEVELOPMENT TOOLS**
+
+- Git · GitHub · Visual Studio Code
 
 ---
 
-## Let's Connect
+### 🧠 MEMORY STORAGE
 
-I'm always open to learning, exchanging ideas, and collaborating on meaningful digital projects.
+Things I enjoy outside my coding activities:
 
-If you're interested in technology, design, or building something useful together, feel free to reach out.
+- Collecting UI/UX inspiration.
+- Exploring creative digital products.
+- Playing games and studying their mechanics.
+- Experimenting with new ideas.
+- Learning things that make me say, "Wait, that's interesting!"
 
-\<div align="center">
+---
 
-**LET'S CREATE SOMETHING MEANINGFUL.**
+### 💌 ESTABLISH CONNECTION
 
-[LinkedIn](https://www.linkedin.com/in/renitadwise) · [Email](mailto\:renitadwi2627@gmail.com) · [Portfolio](https://canva.link/portfolio-renita-2026) · [GitHub](https://github.com/reni-i) · [Instagram](https://www.instagram.com/renita.hyo/)
+Want to collaborate, exchange ideas, or build something interesting together?
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0F1D3D&height=65&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0F1D3D\&height=65\&section=footer)" width="100%" />
+My communication module is always open!
 
-\<sub>Designed with curiosity. Built with purpose.\</sub>
+```text
+╭────────────────────────────────────╮
+│       CONNECTION ESTABLISHED       │
+├────────────────────────────────────┤
+│ EMAIL     : renitadwi2627@gmail.com│
+│ LINKEDIN  : Renita Dwi             │
+│ INSTAGRAM : @renita.hyo            │
+│ PORTFOLIO : Available              │
+│ GITHUB    : @renrennni             │
+╰────────────────────────────────────╯
+```
 
-\</div>
+- [📧 Send an Email](mailto\:renitadwi2627@gmail.com)
+- [💼 LinkedIn](https://www.linkedin.com/in/renita-dwi)
+- [📸 Instagram](https://www.instagram.com/renita.hyo/)
+- [🌐 Portfolio](https://renrennni.github.io/Portfolio-Renita/)
+- [🐙 GitHub](https://github.com/renrennni)
+
+---
+
+\<p align="center">
+&#x20; \<b>♡ END OF TRANSMISSION ♡\</b>
+&#x20; \<br/>
+&#x20; \<code>Made with curiosity, coffee, and a tiny bit of robot magic.\</code>
+&#x20; \<br/>\<br/>
+&#x20; 🤖 \<i>"Still learning. Still building. Still updating..."\</i>
+&#x20; \<br/>
+&#x20; \<b>RENITA.EXE © 2026\</b>
+\</p>
