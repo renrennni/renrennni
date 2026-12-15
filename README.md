@@ -98,11 +98,11 @@ A minimalist 3D puzzle game where players plan their movements to grow moss acro
 
 | 💻 Programming Languages | 🧩 Frameworks & Libraries |
 |:---:|:---:|
-| ![Languages](https://skillicons.dev/icons?i=html,css,js,ts,php,python&theme=light) || ![Frameworks](https://skillicons.dev/icons?i=laravel,react,bootstrap,tailwind&theme=light) |
-| **🗄️ Database & Local Development** || **🎨 Design & Game Development** |
-| ![Database](https://skillicons.dev/icons?i=mysql&theme=light)<br>![Laragon](https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=laragon&logoColor=white) || ![Design](https://skillicons.dev/icons?i=figma,unity&theme=light)<br>![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white) |
-| **🛠️ Development Tools** || **✨ Always Exploring** |
-| ![Tools](https://skillicons.dev/icons?i=git,github,vscode,docker,powershell&theme=light) || *Learning new tools and technologies!* |
+| ![Languages](https://skillicons.dev/icons?i=html,css,js,ts,php,python&theme=light) | ![Frameworks](https://skillicons.dev/icons?i=laravel,react,bootstrap,tailwind&theme=light) |
+| **🗄️ Database & Local Development** | **🎨 Design & Game Development** |
+| ![Database](https://skillicons.dev/icons?i=mysql&theme=light)<br>![Laragon](https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=laragon&logoColor=white) | ![Design](https://skillicons.dev/icons?i=figma,unity&theme=light)<br>![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white) |
+| **🛠️ Development Tools** | **✨ Always Exploring** |
+| ![Tools](https://skillicons.dev/icons?i=git,github,vscode,docker,powershell&theme=light) | *Learning new tools and technologies!* |
 
 ---
 
