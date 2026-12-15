@@ -1,10 +1,6 @@
-<div align="center">
-  
 #  Hola! I'm Renita Dwi
 
 **Web Developer · UI/UX Designer · Creative Explorer**
-
-</div>
 
 📍 Surabaya, Indonesia · 🎓 Universitas Negeri Surabaya
 
@@ -16,13 +12,6 @@ I'm **Reni**, an Informatics Management student at **Universitas Negeri Surabaya
 
 I enjoy turning ideas into digital experiences through code, design, and a little imagination. From building websites and designing interfaces to exploring AI and creating game worlds, I'm always curious about what I can create next.
 
-- 💻 Building websites and digital applications.
-- 🎨 Exploring UI/UX design and creative interfaces.
-- 🤖 Learning about artificial intelligence.
-- 🎮 Exploring game development and interactive experiences.
-- 🌱 Always learning, experimenting, and growing.
-
-**My little motto:** Make it useful, make it meaningful, and have fun along the way! ♡
 
 ---
 
@@ -133,15 +122,16 @@ A minimalist 3D puzzle game where players plan their movements to grow moss acro
 
 ---
 
-## 🪴 Beyond the Screen
+## 📚 Currently Learning
 
-When I'm not busy building something, I enjoy:
+A little progress every day! Here's what I'm currently exploring:
 
-- Collecting UI/UX inspiration.
-- Exploring creative digital products.
-- Playing games and discovering their mechanics.
-- Experimenting with random ideas.
-- Learning something new just because it looks interesting.
+- 💛 **JavaScript** — Improving programming logic and building interactive web experiences.
+- ⚛️ **React & TypeScript** — Building interactive and maintainable web applications.
+- 🤖 **Artificial Intelligence** — Exploring AI integration and RAG-based applications.
+- 🎨 **UI/UX Design** — Improving interface design and user experience.
+- 🌐 **Full-Stack Development** — Deepening my knowledge of modern web development.
+
 
 ---
 
