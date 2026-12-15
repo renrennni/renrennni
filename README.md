@@ -1,6 +1,5 @@
 # Renita Dwi Setiyani
 
-\<div align="center">
 
 \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0F1D3D&height=180&section=header&text=RENITA%20DWI%20SETIYANI&fontSize=32&fontColor=FFFFFF&fontAlignY=43&desc=DESIGN-MINDED%20DEVELOPER%20%7C%20BUILDING%20WITH%20PURPOSE&descSize=11&descAlignY=65&descColor=AFC7F5](https://capsule-render.vercel.app/api?type=rect\&color=0F1D3D\&height=180\&section=header\&text=RENITA%20DWI%20SETIYANI\&fontSize=32\&fontColor=FFFFFF\&fontAlignY=43\&desc=DESIGN-MINDED%20DEVELOPER%20%7C%20BUILDING%20WITH%20PURPOSE\&descSize=11\&descAlignY=65\&descColor=AFC7F5)" width="100%" />
 
@@ -10,7 +9,6 @@ Surabaya, Indonesia · Universitas Negeri Surabaya
 
 [Portfolio](https://reni-i.github.io/Portfolio-Renita/) · [GitHub](https://github.com/reni-i) · [LinkedIn](https://www.linkedin.com/in/renita-dwi)
 
-\</div>
 
 ---
 
