@@ -1,4 +1,4 @@
-#  Hola! I'm Renita Dwi
+##  Hola! I'm Renita Dwi
 
 **Web Developer · UI/UX Designer · Creative Explorer**
 
@@ -6,7 +6,7 @@
 
 ---
 
-## 🌷 A Little About Me
+### 🌷 A Little About Me
 
 I'm **Reni**, an Informatics Management student at **Universitas Negeri Surabaya**.
 
@@ -15,11 +15,11 @@ I enjoy turning ideas into digital experiences through code, design, and a littl
 
 ---
 
-## 🧪 My Creative Projects
+### 🧪 My Creative Projects
 
 A little collection of ideas I've turned into digital experiences.
 
-### 💙 01. PepePort
+#### 💙 01. PepePort
 **Smart Digital Village Portal**
 
 A digital village platform integrating village information, administrative service guidance, news, community activities, an MSME catalogue, an admin dashboard, and an information chatbot.
@@ -30,7 +30,7 @@ A digital village platform integrating village information, administrative servi
 
 ---
 
-### 🤖 02. PepeBot
+#### 🤖 02. PepeBot
 **Village Information Chatbot**
 
 A conversational chatbot that helps residents discover village information using Retrieval-Augmented Generation (RAG).
@@ -41,7 +41,7 @@ A conversational chatbot that helps residents discover village information using
 
 ---
 
-### 💼 03. JobSync
+#### 💼 03. JobSync
 **Smart Job Search**
 
 A modern job search landing page introducing skill-based job discovery, transferable skill insights, resume uploads, and job match scores.
@@ -52,7 +52,7 @@ A modern job search landing page introducing skill-based job discovery, transfer
 
 ---
 
-### 🌸 04. Portfolio Renita
+#### 🌸 04. Portfolio Renita
 **Personal Portfolio Website**
 
 My personal website showcasing my projects, technical skills, educational background, and interests in technology.
@@ -61,7 +61,7 @@ My personal website showcasing my projects, technical skills, educational backgr
 
 ---
 
-### 🌊 05. Nelayar
+#### 🌊 05. Nelayar
 **AI-Powered Fishing Information Platform**
 
 A web platform combining AI and satellite data to help fishermen identify potential fishing areas, monitor ocean conditions, and plan safer routes.
@@ -72,7 +72,7 @@ A web platform combining AI and satellite data to help fishermen identify potent
 
 ---
 
-### 🍳 06. We're Cooked
+#### 🍳 06. We're Cooked
 **Cooking RPG Game**
 
 A cooking-themed RPG where players hunt ingredients, battle food-themed monsters, and prepare meals under time pressure.
@@ -83,7 +83,7 @@ A cooking-themed RPG where players hunt ingredients, battle food-themed monsters
 
 ---
 
-### 🌿 07. Moss Path
+#### 🌿 07. Moss Path
 **Minimalist 3D Puzzle Game**
 
 A minimalist 3D puzzle game where players plan their movements to grow moss across tile-based levels before time runs out.
@@ -96,29 +96,13 @@ A minimalist 3D puzzle game where players plan their movements to grow moss acro
 
 ## ⚙️ My Little Toolbox
 
-### 💻 Programming Languages
-
-![Programming Languages](https://skillicons.dev/icons?i=html,css,js,ts,php,python&theme=light)
-
-### 🧩 Frameworks & Libraries
-
-![Frameworks](https://skillicons.dev/icons?i=laravel,react,bootstrap,tailwind&theme=light)
-
-### 🗄️ Database & Local Development
-
-![Database](https://skillicons.dev/icons?i=mysql&theme=light)
-
-![Laragon](https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=laragon&logoColor=white)
-
-### 🎨 Design & Game Development
-
-![Figma and Unity](https://skillicons.dev/icons?i=figma,unity&theme=light)
-
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-
-### 🛠️ Development Tools
-
-![Development Tools](https://skillicons.dev/icons?i=git,github,vscode,docker,powershell&theme=light)
+| 💻 Programming Languages | 🧩 Frameworks & Libraries |
+|:---:|:---:|
+| ![Languages](https://skillicons.dev/icons?i=html,css,js,ts,php,python&theme=light) | ![Frameworks](https://skillicons.dev/icons?i=laravel,react,bootstrap,tailwind&theme=light) |
+| **🗄️ Database & Local Development** | **🎨 Design & Game Development** |
+| ![Database](https://skillicons.dev/icons?i=mysql&theme=light)<br>![Laragon](https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=laragon&logoColor=white) | ![Design](https://skillicons.dev/icons?i=figma,unity&theme=light)<br>![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white) |
+| **🛠️ Development Tools** | **✨ Always Exploring** |
+| ![Tools](https://skillicons.dev/icons?i=git,github,vscode,docker,powershell&theme=light) | *Learning new tools and technologies!* |
 
 ---
 
