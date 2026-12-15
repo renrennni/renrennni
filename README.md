@@ -1,6 +1,6 @@
-# Renita Dwi Setiyani
-
 <div align="center">
+  
+# Renita Dwi Setiyani
 
 ### welcome to my little corner of the internet ♡
 
@@ -11,6 +11,8 @@ Hi there! I'm **Renita**, an Informatics Management student at **Universitas Neg
 I enjoy turning ideas into digital experiences through code, design, and a little imagination. From building websites and designing interfaces to exploring AI and creating game worlds, I'm always curious about what I can create next.
 
 📍 Surabaya, Indonesia · 🎓 Universitas Negeri Surabaya
+
+</div>
 
 ---
 
