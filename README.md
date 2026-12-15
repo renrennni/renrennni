@@ -1,21 +1,20 @@
 <div align="center">
   
-#  Hola! I'm Renita Dwi Setiyani
+#  Hola! I'm Renita Dwi
 
 **Web Developer · UI/UX Designer · Creative Explorer**
 
-Hi there! I'm **Renita**, an Informatics Management student at **Universitas Negeri Surabaya**.
-
-I enjoy turning ideas into digital experiences through code, design, and a little imagination.
-From building websites and designing interfaces to exploring AI and creating game worlds, I'm always curious about what I can create next.
+</div>
 
 📍 Surabaya, Indonesia · 🎓 Universitas Negeri Surabaya
-
-</div>
 
 ---
 
 ## 🌷 A Little About Me
+
+I'm **Reni**, an Informatics Management student at **Universitas Negeri Surabaya**.
+
+I enjoy turning ideas into digital experiences through code, design, and a little imagination. From building websites and designing interfaces to exploring AI and creating game worlds, I'm always curious about what I can create next.
 
 - 💻 Building websites and digital applications.
 - 🎨 Exploring UI/UX design and creative interfaces.
